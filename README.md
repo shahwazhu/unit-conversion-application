@@ -65,6 +65,10 @@ It represents my early exploration of Python programming beyond basic scripting 
 <li>Practical exploration of desktop application development.</li>
 </ul>
 
+<blockquote>
+<strong>Note:</strong> The original source code also contains experimental sound-effect implementation, which has been intentionally commented out. This functionality was explored purely for learning purposes and is not actively used in the application.
+</blockquote>
+
 <h2>🖥️ Application Preview</h2>
 
 <p align="center">
