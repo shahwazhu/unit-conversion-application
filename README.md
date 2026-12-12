@@ -1,9 +1,5 @@
 <h1 align="center">Unit Conversion Application</h1>
 
-<p align="center">
-<img src="assets/preview.gif" alt="Unit Conversion Application Preview" width="100%">
-</p>
-
 <h3 align="center">A simple desktop-based unit conversion application built using Python and Tkinter.</h3>
 
 <p align="center">
