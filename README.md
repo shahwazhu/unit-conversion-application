@@ -101,6 +101,10 @@ It represents my early exploration of Python programming beyond basic scripting 
        width="85%">
 </p>
 
+<blockquote>
+<strong>Note:</strong> The application interface includes multiple unit categories in its dropdown selection options. However, the actual conversion functionality and underlying conversion logic have been implemented only for <strong>Length</strong> conversions. The remaining dropdown options are currently non-functional. Their conversion logic can be extended using the same implementation approach followed for Length conversions, as the underlying programming concepts remain similar.
+</blockquote>
+
 <h2>📂 Project Structure</h2>
 
 <pre>
