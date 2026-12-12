@@ -68,7 +68,7 @@ It represents my early exploration of Python programming beyond basic scripting 
 <h2>🖥️ Application Preview</h2>
 
 <p align="center">
-<strong>01. Application Interface</strong>
+<strong>01. Application Launch</strong>
 </p>
 
 <p align="center">
